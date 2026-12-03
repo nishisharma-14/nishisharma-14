@@ -9,11 +9,11 @@
 --- 
 
 ### 📌 About Me!
-- 🎓 First-year **B.Tech CSE student at LPU**
-- 🛠️ I love building **tech projects** that blend software + real-world use
+- 🎓 **B.Tech CSE student at LPU**
+- 🛠️ I love building &  **tech projects** that blend software + real-world use
 - 💬 Ask me about **HTML, CSS, JavaScript, Python, C++, MySQL**
 - 📫 Reach me at:  **[nishi200714sharma@gmail.com]**
-- 🌐 Portfolio: Coming soon!!
+- 🌐 [Portfolio](https://nishisharma-14.github.io/)
 
 ---
 
@@ -26,7 +26,7 @@
 ### 🛠️ Tech Stack!!!
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,javascript,c,cpp,python,mysql,postgresql,github,vscode,gcp,jenkins&perline=8&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,javascript,c,cpp,python,mysql,postgresql,github,vscode,gcp,jenkins,docker&perline=8&theme=dark" />
 </p>
 
 ---
@@ -36,8 +36,6 @@
 =- 🍽️ **Dish Delight** – Restaurant website with rotating dish animation  
 - ⚡ **Transmission Line Fault Detector** – Flame & temp sensors + relay simulation 
 - 📊 **Excel & Tableau Dashboards** – Data-driven MOOC projects
-- 🛍️ Amazon Clone Project- A responsive Amazon-inspired e-commerce UI built with HTML, CSS, and JS.
-
 ---
 
 ### 📊 GitHub Stats
